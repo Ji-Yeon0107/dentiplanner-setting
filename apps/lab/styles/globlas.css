@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+@import '@dentiplanner/tailwindcss-theme/theme.css' theme;
+
+@theme {
+}

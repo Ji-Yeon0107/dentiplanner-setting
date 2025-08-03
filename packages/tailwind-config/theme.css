@@ -1,0 +1,79 @@
+@theme {
+  /* 기본 색상 */
+
+  --color-dentiplanner-primary: #31b37b;
+  --color-dentiplanner-primary2: #e2f4ed;
+  --color-dentiplanner-background: #f7f9fc;
+
+  --color-dentiplanner-white: #ffffff;
+  --color-dentiplanner-grey-100: #f7f9fc;
+  --color-dentiplanner-grey-200: #e2e8f0;
+  --color-dentiplanner-grey-300: #cbd5e1;
+  --color-dentiplanner-grey-400: #94a3b8;
+  --color-dentiplanner-grey-500: #64748b;
+  --color-dentiplanner-grey-600: #475569;
+  --color-dentiplanner-grey-700: #334155;
+  --color-dentiplanner-grey-800: #1e293b;
+  --color-dentiplanner-grey-900: #0f172a;
+
+  /* 그린 계열 */
+  --color-dentiplanner-green-100: #e6f4ea;
+  --color-dentiplanner-green-200: #c7edd5;
+  --color-dentiplanner-green-300: #9ee2bb;
+  --color-dentiplanner-green-400: #5fc493;
+  --color-dentiplanner-green-500: #31b37b;
+  --color-dentiplanner-green-600: #00a661;
+  --color-dentiplanner-green-700: #078152;
+  --color-dentiplanner-green-800: #006644;
+  --color-dentiplanner-green-900: #004d30;
+
+  /* 레드 계열 */
+  --color-dentiplanner-red-100: #ffe6e6;
+  --color-dentiplanner-red-200: #ffcccc;
+  --color-dentiplanner-red-300: #ff9999;
+  --color-dentiplanner-red-400: #ff6666;
+  --color-dentiplanner-red-500: #ff3333;
+  --color-dentiplanner-red-600: #ff1a1a;
+  --color-dentiplanner-red-700: #cc0000;
+  --color-dentiplanner-red-800: #990000;
+  --color-dentiplanner-red-900: #660000;
+
+  /* 오렌지 계열 */
+  --color-dentiplanner-orange-100: #ffe8dc;
+  --color-dentiplanner-orange-200: #ffd2b8;
+  --color-dentiplanner-orange-300: #ffbb99;
+  --color-dentiplanner-orange-400: #ff944d;
+  --color-dentiplanner-orange-500: #ff751a;
+  --color-dentiplanner-orange-600: #ff6600;
+  --color-dentiplanner-orange-700: #cc5200;
+  --color-dentiplanner-orange-800: #993d00;
+  --color-dentiplanner-orange-900: #662900;
+
+  /* 블루 계열 */
+  --color-dentiplanner-blue-100: #e6f0ff;
+  --color-dentiplanner-blue-200: #cce0ff;
+  --color-dentiplanner-blue-300: #99c2ff;
+  --color-dentiplanner-blue-400: #66a3ff;
+  --color-dentiplanner-blue-500: #3385ff;
+  --color-dentiplanner-blue-600: #0066ff;
+  --color-dentiplanner-blue-700: #0052cc;
+  --color-dentiplanner-blue-800: #003d99;
+  --color-dentiplanner-blue-900: #002966;
+
+  /* 옐로우 계열 */
+  --color-dentiplanner-yellow-100: #fff9e6;
+  --color-dentiplanner-yellow-200: #fff2cc;
+  --color-dentiplanner-yellow-300: #ffe699;
+  --color-dentiplanner-yellow-400: #ffdb66;
+  --color-dentiplanner-yellow-500: #ffcc00;
+  --color-dentiplanner-yellow-600: #e6b800;
+  --color-dentiplanner-yellow-700: #cc9900;
+  --color-dentiplanner-yellow-800: #996b00;
+  --color-dentiplanner-yellow-900: #664400;
+
+  /* font */
+  --font-dentiplanner:
+    "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto,
+    "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR",
+    sans-serif;
+}
