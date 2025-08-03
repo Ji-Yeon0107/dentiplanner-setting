@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
-import '../styles/globlas.css'; // Ensure the global styles are imported
+import '../styles/globals.css'; // Ensure the global styles are imported
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
   <React.StrictMode>
